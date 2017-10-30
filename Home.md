@@ -1,8 +1,5 @@
 # Welcome to the Community Management Pack Catalog (CMPC) UI wiki!
 
-### Is this the repository you are looking for?
-The Community Management Pack Catalog (CMPC) consists of two distinct GitHub repositories.  This repository (scom-community-catalog-ui) and wiki relate to the UI and operational code portion of the project.  The repository holding the data used to populate the management packs contained within the CMPC is [scom-community-catalog](https://github.com/squaredup/scom-community-catalog/wiki).
-
 ## UI Overview
 After importing the CMPC management pack, the Operations Manager console has a new section created under Administration with the title "Management Packs (Community)."  Under this section, three additional views are available, each with specific functionality.
 
